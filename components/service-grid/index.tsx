@@ -27,7 +27,7 @@ export function ServiceGrid({ items }: Props) {
             sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
             className="object-cover brightness-50"
           />
-          <h3 className="absolute top-1/2 left-1/2 z-10 w-full -translate-x-1/2 -translate-y-1/2 text-center text-background">
+          <h3 className="absolute top-1/2 left-1/2 z-10 w-full -translate-x-1/2 -translate-y-1/2 text-center text-white">
             {title}
           </h3>
         </li>
